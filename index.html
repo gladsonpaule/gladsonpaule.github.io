@@ -23,7 +23,6 @@
     try { t = localStorage.getItem('theme'); } catch (e) {}
     if (!t) t = 'light';
     document.documentElement.setAttribute('data-theme', t);
-    try { if (!sessionStorage.getItem('intro') && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { document.documentElement.classList.add('has-intro'); sessionStorage.setItem('intro', '1'); } } catch (e) {}
   })();
 </script>
 <link as="font" crossorigin="" href="fonts/sora-latin-wght-normal.woff2" rel="preload" type="font/woff2"/>
@@ -31,7 +30,6 @@
 <link href="css/style.css" rel="stylesheet"/>
 </head>
 <body>
-<div class="intro" aria-hidden="true"><span class="intro__dot"></span><span class="intro__dot"></span><span class="intro__dot"></span><span class="intro__dot"></span></div>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav" id="nav">
 <a aria-label="Gladson Paul E, back to top" class="nav__brand" href="#top">Gladson Paul E</a>
