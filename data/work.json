@@ -1,0 +1,52 @@
+[
+  {
+    "title": "URIS",
+    "what": "An underwater robot, shaped like a stingray, for finding and recovering flood victims.",
+    "text": "I worked on the electronics and research side, bringing the cameras and sensors together on one onboard computer. URIS won the IEEE Region 10 Robotics Competition in Tokyo and reached the finals of the Global Sustainability Challenge in Munich, where I led the team. It holds a design patent granted in March 2026.",
+    "logoMedia": false,
+    "img": {
+      "alt": "The red, stingray-shaped URIS underwater robot on a table",
+      "src": "img/projects-uris.webp",
+      "width": "1024",
+      "height": "683"
+    }
+  },
+  {
+    "title": "Plant microbial fuel cell",
+    "what": "Electricity from soil, microbes and plant roots, for remote farms with no grid.",
+    "text": "I lead the team. We took it from a lab idea to trials on a working farm, testing different plants and electrode combinations along the way. It won the innoWAH! sustainability contest run by IIT PALS, the IIT Madras alumni association, and ThingQbator Cohort 7 by Nasscom Foundation and Cisco.",
+    "logoMedia": false,
+    "img": {
+      "alt": "Team members measuring voltage from a plant fuel cell, with a diagram and electrode plates",
+      "src": "img/projects-pmfc.webp",
+      "width": "1280",
+      "height": "794"
+    }
+  },
+  {
+    "title": "Sustainable Water Management - A Village Water Study",
+    "what": "Where the water goes, and what it costs, in a village in Dindigul, Tamil Nadu, India.",
+    "text": "We mapped 500 households and found a 34% shortfall in supply. I audited how families store and pay for water, then used GIS to shape options that could serve 2,061 people. Two rainwater harvesting designs were projected to save the village Rs 25 lakh. Guided by Prof. Pennan Chinnasamy at IIT Bombay.",
+    "logoMedia": false,
+    "img": {
+      "alt": "The study team standing with villagers outside a community building",
+      "src": "img/experience-interaction-with-the-community-rudra-intership.webp",
+      "width": "1280",
+      "height": "720",
+      "style": "object-position: 38% 50%"
+    }
+  },
+  {
+    "title": "DRISHTI",
+    "what": "A Rs 2 crore CSR proposal to equip a school to teach visually impaired students.",
+    "text": "The plan builds the school's ability to teach 120+ visually impaired students alongside everyone else, with a 12-month implementation plan, a detailed budget and measures tied to the SDGs. It estimates over 80% of these students would stay in school. A group project for the course TD 632, guided by Prof. Bakul Rao at IIT Bombay.",
+    "logoMedia": true,
+    "img": {
+      "alt": "DRISHTI logo: the name in braille cells with the words Empowering Visually Impaired Students",
+      "src": "img/projects-drishti.webp",
+      "width": "735",
+      "height": "735",
+      "style": "object-position: 50% 38%"
+    }
+  }
+]

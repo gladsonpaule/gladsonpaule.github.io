@@ -1,0 +1,84 @@
+{
+  "title": "Skills",
+  "groups": [
+    {
+      "title": "Impact and management",
+      "items": [
+        "Project and operations management",
+        "Stakeholder management",
+        "CSR and ESG",
+        "SROI and impact assessment",
+        "Monitoring and evaluation",
+        "SDG metrics",
+        "Fundraising",
+        "Product development",
+        "Documentation"
+      ]
+    },
+    {
+      "title": "Data and tools",
+      "items": [
+        "Python",
+        "SQL",
+        "Excel",
+        "Power BI",
+        "System Dynamics",
+        "QGIS",
+        "KoboCollect",
+        "MATLAB",
+        "Canva",
+        "Notion",
+        "MS Office"
+      ]
+    },
+    {
+      "title": "Embedded and hardware",
+      "items": [
+        "Arduino",
+        "Raspberry Pi",
+        "ArduPilot (ArduRover, ArduSub, obstacle avoidance)",
+        "Embedded C"
+      ]
+    },
+    {
+      "title": "Sensors and actuators",
+      "items": [
+        "LiDAR",
+        "Ultrasonic",
+        "IR",
+        "IMU",
+        "GPS",
+        "Load cells",
+        "pH",
+        "Pressure sensors",
+        "Motor drivers"
+      ]
+    },
+    {
+      "title": "Biomedical",
+      "items": [
+        "Biosignal acquisition and processing (ECG, EMG, EEG)",
+        "Filtering",
+        "Bioinstrumentation"
+      ]
+    },
+    {
+      "title": "Fabrication and design",
+      "items": [
+        "EasyEDA PCB design",
+        "3D printing (FDM)",
+        "Fusion 360"
+      ]
+    },
+    {
+      "title": "Domains",
+      "items": [
+        "Underwater robotics",
+        "IoT",
+        "Clean energy",
+        "Assistive technology",
+        "Disaster response"
+      ]
+    }
+  ]
+}

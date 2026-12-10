@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>{{site.title}}</title>
+<meta content="Personal portfolio website of a technology-and-development student and engineer. A violet and white page with a very large name, a photo of the person speaking at an event, and a fine ripple pattern in the background. Has a light and dark theme switch. Also known as a personal site or resume page." name="claude:search"/>
+<meta content="{{site.description}}" name="description"/>
+<meta content="#4A1FCB" name="theme-color"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<meta name="theme-color" content="#4a1fd6">
+<meta content="website" property="og:type"/>
+<meta content="{{site.ogTitle}}" property="og:title"/>
+<meta content="{{site.ogDescription}}" property="og:description"/>
+<meta content="og.png" property="og:image"/>
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="og.png">
+<meta content="summary_large_image" name="twitter:card"/>
+<script>
+  // Set theme before first paint so there is no flash.
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+    try { if (!sessionStorage.getItem('intro') && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { document.documentElement.classList.add('has-intro'); sessionStorage.setItem('intro', '1'); } } catch (e) {}
+  })();
+</script>
+<link as="font" crossorigin="" href="fonts/sora-latin-wght-normal.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="fonts/dm-sans-latin-wght-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="intro" aria-hidden="true"><span class="intro__dot"></span><span class="intro__dot"></span><span class="intro__dot"></span><span class="intro__dot"></span></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+<a aria-label="Gladson Paul E, back to top" class="nav__brand" href="#top">Gladson Paul E</a>
+<nav aria-label="Main" class="nav__links" id="navlinks">
+<!--@nav-->
+</nav>
+<button aria-label="Switch to dark theme" class="theme" id="theme" type="button">
+<span aria-hidden="true" class="theme__dot"></span>
+</button>
+<button aria-controls="navlinks" aria-expanded="false" class="menu" id="menu" type="button">Menu</button>
+</header>
+<main id="main">
+<!--@hero-->
+<!--@about-->
+<section aria-labelledby="edu-title" class="edu" id="education">
+<h2 class="sec-title" id="edu-title">Education</h2>
+<div class="edu-list">
+<!--@education-->
+</div>
+</section>
+<section aria-labelledby="work-title" class="work" id="work">
+<div class="work__pin" id="workpin">
+<header class="work__head">
+<h2 id="work-title">Featured work</h2>
+</header>
+<div aria-label="Selected projects" class="work__track" id="worktrack" tabindex="0">
+<!--@work-->
+</div>
+<div aria-hidden="true" class="work__bar"><span id="workbar"></span></div>
+</div>
+</section>
+<section aria-labelledby="journey-title" class="journey" id="journey">
+<h2 class="sec-title" id="journey-title">Journey</h2>
+<div class="journey__grid">
+<div aria-hidden="true" class="journey__year">
+<div class="yr" id="yr">
+<span aria-hidden="true" class="mo"><span class="mo__m"><span class="mo__s"><i>Jan</i><i>Feb</i><i>Mar</i><i>Apr</i><i>May</i><i>Jun</i><i>Jul</i><i>Aug</i><i>Sep</i><i>Oct</i><i>Nov</i><i>Dec</i></span></span></span>
+<span class="yr__d"><span class="yr__s"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span>
+<span class="yr__d"><span class="yr__s"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span>
+<span class="yr__d"><span class="yr__s"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span>
+<span class="yr__d"><span class="yr__s"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span>
+</div>
+</div>
+<ol class="tl" id="tl">
+<span aria-hidden="true" class="tl__rail"><span class="tl__fill" id="tlfill"></span></span>
+<!--@journey-->
+</ol>
+</div>
+</section>
+<section aria-labelledby="places-title" class="places" id="places">
+<div class="places__in">
+<h2 class="sec-title" id="places-title">Where I've been</h2>
+<p class="places__lede">The cities behind my studies, competitions and fieldwork. Pick a pin to see what happened there.</p>
+<div class="places__bar">
+<div aria-label="Filter by type" class="places__legend" role="group">
+<button aria-pressed="true" class="leg" data-cat="edu" type="button"><i></i>Education</button>
+<button aria-pressed="true" class="leg" data-cat="comp" type="button"><i></i>Competitions and awards</button>
+<button aria-pressed="true" class="leg" data-cat="field" type="button"><i></i>Fieldwork</button>
+</div>
+<div aria-label="Map view" class="places__view" role="group">
+<button aria-pressed="true" class="view" data-view="world" type="button">World</button>
+<button aria-pressed="false" class="view" data-view="india" type="button">India</button>
+</div>
+</div>
+<div class="places__stage">
+<div aria-label="Interactive map of places" class="places__map" id="pmap" role="group"></div>
+<aside aria-live="polite" class="places__card" id="pcard"></aside>
+</div>
+</div>
+</section>
+<section class="awards" id="awards">
+<div class="awards__in">
+<!--@awards-->
+</div>
+</section>
+<section class="minis" id="projects">
+<div class="minis__in">
+<h2 class="minis__title">More projects</h2>
+<ul class="minis__list">
+<!--@projects-->
+</ul>
+</div>
+</section>
+<section class="pubs" id="patent">
+<div class="pubs__in">
+<h2 class="pubs__title">Patent and paper</h2>
+<div class="pubs__grid">
+<!--@publications-->
+</div>
+</div>
+</section>
+<section class="skills" id="skills">
+<div class="skills__in">
+<h2 class="skills__title">Skills</h2>
+<div class="sgrid">
+<!--@skills-->
+</div>
+</div>
+</section>
+<dialog aria-label="Resumes" class="rs" data-lenis-prevent="" id="rs">
+<div class="rs__card"><button class="rs__x" id="rs-x" type="button" aria-label="Close">&times;</button>
+<h3>Resume</h3><p>Pick the one that fits the role.</p>
+<a class="rs__row" href="resume/Gladson-Paul-E-Resume.pdf" download><span><b>Management</b><em>Leadership, consulting and operations</em></span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a>
+<a class="rs__row" href="resume/Gladson-Paul-E-Resume-Electronics.pdf" download><span><b>Electronics and hardware</b><em>Robotics, embedded and product design</em></span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a>
+</div></dialog>
+<dialog aria-label="Photo viewer" class="lb" data-lenis-prevent="" id="lb">
+<button aria-label="Close" class="lb__x" type="button">Close</button>
+<div class="lb__card">
+<img alt="" class="lb__img"/>
+<div class="lb__text">
+<h3 class="lb__title"></h3>
+<p class="lb__sub"></p>
+<p class="lb__note"></p>
+<button class="lb__map" id="lb-map" type="button" hidden>Show on map</button>
+</div>
+</div>
+</dialog>
+</main>
+<!--@footer-->
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/main.js"></script>
+<script src="js/places.js"></script>
+</body>
+</html>

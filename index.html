@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Gladson Paul E</title>
+<meta content="Personal portfolio website of a technology-and-development student and engineer. A violet and white page with a very large name, a photo of the person speaking at an event, and a fine ripple pattern in the background. Has a light and dark theme switch. Also known as a personal site or resume page." name="claude:search"/>
+<meta content="Gladson Paul E. Biomedical engineer turned technology and development student at IIT Bombay. I build things that work for people." name="description"/>
+<meta content="#4A1FCB" name="theme-color"/>
+<link href="favicon.svg" rel="icon" type="image/svg+xml"/>
+<meta name="theme-color" content="#4a1fd6">
+<meta content="website" property="og:type"/>
+<meta content="Gladson Paul E" property="og:title"/>
+<meta content="Biomedical engineer turned technology and development student at IIT Bombay. I build things that work for people." property="og:description"/>
+<meta content="og.png" property="og:image"/>
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:image" content="og.png">
+<meta content="summary_large_image" name="twitter:card"/>
+<script>
+  // Set theme before first paint so there is no flash.
+  (function () {
+    var t = null;
+    try { t = localStorage.getItem('theme'); } catch (e) {}
+    if (!t) t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', t);
+    try { if (!sessionStorage.getItem('intro') && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { document.documentElement.classList.add('has-intro'); sessionStorage.setItem('intro', '1'); } } catch (e) {}
+  })();
+</script>
+<link as="font" crossorigin="" href="fonts/sora-latin-wght-normal.woff2" rel="preload" type="font/woff2"/>
+<link as="font" crossorigin="" href="fonts/dm-sans-latin-wght-normal.woff2" rel="preload" type="font/woff2"/>
+<link href="css/style.css" rel="stylesheet"/>
+</head>
+<body>
+<div class="intro" aria-hidden="true"><span class="intro__dot"></span><span class="intro__dot"></span><span class="intro__dot"></span><span class="intro__dot"></span></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+<a aria-label="Gladson Paul E, back to top" class="nav__brand" href="#top">Gladson Paul E</a>
+<nav aria-label="Main" class="nav__links" id="navlinks">
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#work">Work</a>
+<a href="#journey">Journey</a>
+<a href="#awards">Awards</a>
+<a href="#contact">Contact</a>
+
+</nav>
+<button aria-label="Switch to dark theme" class="theme" id="theme" type="button">
+<span aria-hidden="true" class="theme__dot"></span>
+</button>
+<button aria-controls="navlinks" aria-expanded="false" class="menu" id="menu" type="button">Menu</button>
+</header>
+<main id="main">
+<section class="hero" id="top">
+<canvas aria-hidden="true" class="hero__canvas" id="ripples"></canvas>
+<div class="hero__text">
+<h1 aria-label="Gladson Paul E" class="hero__name">
+<span class="line"><span class="line__in" data-split="">Gladson</span></span>
+<span class="line"><span class="line__in" data-split="">Paul E</span></span>
+</h1>
+<p class="hero__tag">I build things that work for people.</p>
+<p class="hero__sub">M.Tech student in Technology and Development at IIT Bombay. I work where technology, people and policy meet, and stay with an idea until it reaches the people it is for.</p>
+</div>
+<figure class="hero__photo">
+<div class="hero__frame">
+<img alt="Gladson speaking into a microphone at an event" fetchpriority="high" height="1200" src="img/me-speaking.webp" width="1800"/>
+</div>
+</figure>
+</section>
+
+<section class="about" id="about">
+<figure class="about__photo">
+<img alt="Portrait of Gladson Paul E" height="800" src="img/me-portrait.webp" width="800"/>
+</figure>
+<div class="about__body">
+<h2 class="about__title">About me</h2>
+<p class="about__more">I started in biomedical engineering at KIT, Coimbatore, building hardware: a waste sorter, an IV drip monitor, an underwater robot. At IIT Bombay I study Technology and Development, which adds the other half of the question: who a project is for, who pays for it, and whether it keeps working after the team has gone.</p>
+<p class="about__more">I have competed in Tokyo and Munich, helped student startups raise Rs 10 lakh+, and studied water access in a village in Tamil Nadu. I speak English and Tamil, with working Hindi and Malayalam. Away from work I sing and play keyboard, guitar and ukulele.</p>
+</div>
+</section>
+
+<section aria-labelledby="edu-title" class="edu" id="education">
+<h2 class="sec-title" id="edu-title">Education</h2>
+<div class="edu-list">
+<article class="edu-b edu-b--iitb">
+<img alt="IIT Bombay logo" class="edu-b__logo" height="120" loading="lazy" src="img/edu-logo-iitb.webp" width="120"/>
+<div class="edu-b__text">
+<p class="tl__date">2025 to 2027</p>
+<h3><span class="rise">M.Tech, Technology and Development</span></h3>
+<p class="tl__org">IIT Bombay, Mumbai, Maharashtra, India</p>
+</div>
+</article>
+<article class="edu-b edu-b--kit">
+<img alt="Kalaignarkarunanidhi Institute of Technology, Coimbatore logo" class="edu-b__logo" height="120" loading="lazy" src="img/edu-logo-kit.webp" width="120"/>
+<div class="edu-b__text">
+<p class="tl__date">2021 to 2025</p>
+<h3><span class="rise">B.E., Biomedical Engineering</span></h3>
+<p class="tl__org">Kalaignarkarunanidhi Institute of Technology, Coimbatore, Tamil Nadu, India</p>
+</div>
+</article>
+<article class="edu-b edu-b--nmcs">
+<img alt="Nirmala Matha Convent School, Coimbatore logo" class="edu-b__logo" height="120" loading="lazy" src="img/edu-logo-nmcs.webp" width="120"/>
+<div class="edu-b__text">
+<p class="tl__date">2017 to 2019</p>
+<h3><span class="rise">Higher secondary</span></h3>
+<p class="tl__org">Nirmala Matha Convent School, Coimbatore, Tamil Nadu, India</p>
+</div>
+</article>
+
+</div>
+</section>
+<section aria-labelledby="work-title" class="work" id="work">
+<div class="work__pin" id="workpin">
+<header class="work__head">
+<h2 id="work-title">Featured work</h2>
+</header>
+<div aria-label="Selected projects" class="work__track" id="worktrack" tabindex="0">
+<article class="proj">
+<div class="proj__text">
+<h3>URIS</h3>
+<p class="proj__what">An underwater robot, shaped like a stingray, for finding and recovering flood victims.</p>
+<p>I worked on the electronics and research side, bringing the cameras and sensors together on one onboard computer. URIS won the IEEE Region 10 Robotics Competition in Tokyo and reached the finals of the Global Sustainability Challenge in Munich, where I led the team. It holds a design patent granted in March 2026.</p>
+</div>
+<figure class="proj__media"><img alt="The red, stingray-shaped URIS underwater robot on a table" height="683" src="img/projects-uris.webp" width="1024"/></figure>
+</article>
+<article class="proj">
+<div class="proj__text">
+<h3>Plant microbial fuel cell</h3>
+<p class="proj__what">Electricity from soil, microbes and plant roots, for remote farms with no grid.</p>
+<p>I lead the team. We took it from a lab idea to trials on a working farm, testing different plants and electrode combinations along the way. It won the innoWAH! sustainability contest run by IIT PALS, the IIT Madras alumni association, and ThingQbator Cohort 7 by Nasscom Foundation and Cisco.</p>
+</div>
+<figure class="proj__media"><img alt="Team members measuring voltage from a plant fuel cell, with a diagram and electrode plates" height="794" src="img/projects-pmfc.webp" width="1280"/></figure>
+</article>
+<article class="proj">
+<div class="proj__text">
+<h3>Sustainable Water Management - A Village Water Study</h3>
+<p class="proj__what">Where the water goes, and what it costs, in a village in Dindigul, Tamil Nadu, India.</p>
+<p>We mapped 500 households and found a 34% shortfall in supply. I audited how families store and pay for water, then used GIS to shape options that could serve 2,061 people. Two rainwater harvesting designs were projected to save the village Rs 25 lakh. Guided by Prof. Pennan Chinnasamy at IIT Bombay.</p>
+</div>
+<figure class="proj__media"><img alt="The study team standing with villagers outside a community building" height="720" src="img/experience-interaction-with-the-community-rudra-intership.webp" style="object-position: 38% 50%" width="1280"/></figure>
+</article>
+<article class="proj">
+<div class="proj__text">
+<h3>DRISHTI</h3>
+<p class="proj__what">A Rs 2 crore CSR proposal to equip a school to teach visually impaired students.</p>
+<p>The plan builds the school's ability to teach 120+ visually impaired students alongside everyone else, with a 12-month implementation plan, a detailed budget and measures tied to the SDGs. It estimates over 80% of these students would stay in school. A group project for the course TD 632, guided by Prof. Bakul Rao at IIT Bombay.</p>
+</div>
+<figure class="proj__media proj__media--logo"><img alt="DRISHTI logo: the name in braille cells with the words Empowering Visually Impaired Students" height="735" src="img/projects-drishti.webp" style="object-position: 50% 38%" width="735"/></figure>
+</article>
+
+</div>
+<div aria-hidden="true" class="work__bar"><span id="workbar"></span></div>
+</div>
+</section>
+<section aria-labelledby="journey-title" class="journey" id="journey">
+<h2 class="sec-title" id="journey-title">Journey</h2>
+<div class="journey__grid">
+<div aria-hidden="true" class="journey__year">
+<div class="yr" id="yr">
+<span aria-hidden="true" class="mo"><span class="mo__m"><span class="mo__s"><i>Jan</i><i>Feb</i><i>Mar</i><i>Apr</i><i>May</i><i>Jun</i><i>Jul</i><i>Aug</i><i>Sep</i><i>Oct</i><i>Nov</i><i>Dec</i></span></span></span>
+<span class="yr__d"><span class="yr__s"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span>
+<span class="yr__d"><span class="yr__s"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span>
+<span class="yr__d"><span class="yr__s"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span>
+<span class="yr__d"><span class="yr__s"><i>0</i><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i></span></span>
+</div>
+</div>
+<ol class="tl" id="tl">
+<span aria-hidden="true" class="tl__rail"><span class="tl__fill" id="tlfill"></span></span>
+<li class="tl__item" data-month="6" data-year="2026" id="j-pgac">
+<span aria-hidden="true" class="tl__dot"></span>
+<div class="tl__body">
+<p class="tl__date">Jun 2026 to now</p>
+<h3><span class="rise">Design Nominee</span></h3>
+<p class="tl__org">Post Graduate Academic Council, IIT Bombay</p>
+<p>I lead the visual identity for the postgraduate council, designing communication assets for 2,000+ students while working with a council team of 40+.</p>
+</div>
+</li>
+<li class="tl__item" data-month="5" data-year="2026" id="j-rudra">
+<span aria-hidden="true" class="tl__dot"></span>
+<div class="tl__body">
+<p class="tl__date">May to Jul 2026</p>
+<h3><span class="rise">Research Intern</span></h3>
+<p class="tl__org">RuDRA Lab, IIT Bombay</p>
+<p>Built an SROI analysis for a village drinking-water system carrying a Rs 90 lakh economic burden. Mapped 500+ households and found barriers affecting 59% of users.</p>
+</div>
+</li>
+<li class="tl__item" data-month="3" data-year="2026" id="j-hult">
+<span aria-hidden="true" class="tl__dot"></span>
+<div class="tl__body">
+<p class="tl__date">Mar to Apr 2026</p>
+<h3><span class="rise">Startups Coordinator</span></h3>
+<p class="tl__org">Hult Prize Nationals, IIT Bombay</p>
+<p>Coordinated logistics and communication for 19 startup teams at the national finals and was the on-ground contact for 20+ startups. On finals day I managed a panel room that evaluated startups.</p>
+</div>
+</li>
+<li class="tl__item" data-month="9" data-year="2025" id="j-iic">
+<span aria-hidden="true" class="tl__dot"></span>
+<div class="tl__body">
+<p class="tl__date">Sep 2025 to Mar 2026</p>
+<h3><span class="rise">Operations Manager</span></h3>
+<p class="tl__org">Institution's Innovation Council, IIT Bombay</p>
+<p>Part of the first team nominated by the Deputy Director. Compared 10+ innovation councils, designed the council's brand identity and helped produce IIT Bombay's first Innovation Magazine for School Children.</p>
+</div>
+</li>
+<li class="tl__item" data-month="7" data-year="2025" id="j-ta">
+<span aria-hidden="true" class="tl__dot"></span>
+<div class="tl__body">
+<p class="tl__date">Jul 2025 to now</p>
+<h3><span class="rise">Teaching Assistant, IT Team</span></h3>
+<p class="tl__org">Technology and Development, IIT Bombay</p>
+<p>Keep the department website up to date and run audio-visual support for departmental events.</p>
+</div>
+</li>
+<li class="tl__item" data-month="1" data-year="2025" id="j-karuviyan">
+<span aria-hidden="true" class="tl__dot"></span>
+<div class="tl__body">
+<p class="tl__date">Jan to Jun 2025</p>
+<h3><span class="rise">Management Trainee Intern</span></h3>
+<p class="tl__org">Karuviyan Innovatives LLP, Coimbatore, Tamil Nadu, India</p>
+<p>Worked in a team of 10+ across fundraising, operations and investor coordination, and built an Excel tracker for projects and purchases. Helped pitch at 4 funding events, where the team secured up to Rs 10 lakh.</p>
+</div>
+</li>
+<li class="tl__item" data-month="6" data-year="2024" id="j-pdc">
+<span aria-hidden="true" class="tl__dot"></span>
+<div class="tl__body">
+<p class="tl__date">Jun 2024 to Feb 2025</p>
+<h3><span class="rise">Institute Secretary</span></h3>
+<p class="tl__org">Product Development Centre, KIT, Coimbatore, Tamil Nadu, India</p>
+<p>Led a student body of 20+ serving 1,500+ students in national and international competitions. Mentored 5+ teams through to incorporation, helped mobilise Rs 10 lakh+ in funding, and built a repository of 40+ projects.</p>
+</div>
+</li>
+<li class="tl__item" data-month="9" data-year="2023" id="j-pals">
+<span aria-hidden="true" class="tl__dot"></span>
+<div class="tl__body">
+<p class="tl__date">Sep 2023 to May 2024</p>
+<h3><span class="rise">Student Leader Intern</span></h3>
+<p class="tl__org">IIT PALS, KIT, Coimbatore, Tamil Nadu, India</p>
+<p>Led the KIT team of the IIT alumni leadership programme. Brought 1,350+ students into 52 events and lifted participation by 27%. Guided startup teams to Rs 5 lakh in seed funding.</p>
+</div>
+</li>
+
+</ol>
+</div>
+</section>
+<section aria-labelledby="places-title" class="places" id="places">
+<div class="places__in">
+<h2 class="sec-title" id="places-title">Where I've been</h2>
+<p class="places__lede">The cities behind my studies, competitions and fieldwork. Pick a pin to see what happened there.</p>
+<div class="places__bar">
+<div aria-label="Filter by type" class="places__legend" role="group">
+<button aria-pressed="true" class="leg" data-cat="edu" type="button"><i></i>Education</button>
+<button aria-pressed="true" class="leg" data-cat="comp" type="button"><i></i>Competitions and awards</button>
+<button aria-pressed="true" class="leg" data-cat="field" type="button"><i></i>Fieldwork</button>
+</div>
+<div aria-label="Map view" class="places__view" role="group">
+<button aria-pressed="true" class="view" data-view="world" type="button">World</button>
+<button aria-pressed="false" class="view" data-view="india" type="button">India</button>
+</div>
+</div>
+<div class="places__stage">
+<div aria-label="Interactive map of places" class="places__map" id="pmap" role="group"></div>
+<aside aria-live="polite" class="places__card" id="pcard"></aside>
+</div>
+</div>
+</section>
+<section class="awards" id="awards">
+<div class="awards__in">
+<h2 class="awards__title">Awards</h2>
+<p class="awards__lede">Robotics, hackathons, sustainability and student leadership, from Coimbatore to Tokyo and Munich.</p>
+<div class="gallery">
+<div class="gal-row">
+<figure class="shot" style="--r:2.443"><button aria-label="Open photo: Distinguished Alumni Award" class="shot__btn" data-cap="Distinguished Alumni Award. Coimbatore, Tamil Nadu, India, 2026" data-full="img/awards-distinguished-alumni-award.webp" type="button"><img alt="Distinguished Alumni Award. Coimbatore, Tamil Nadu, India, 2026" height="524" src="img/awards-distinguished-alumni-award.webp" width="1280"/></button><figcaption><b>Distinguished Alumni Award</b><span>Coimbatore, Tamil Nadu, India, 2026</span></figcaption></figure>
+<figure class="shot" style="--r:1.504"><button aria-label="Open photo: Global finalists, Global Sustainability Challenge" class="shot__btn" data-cap="Global finalists, Global Sustainability Challenge. Munich, Bavaria, Germany, 2026" data-full="img/awards-global-finalist-global-sustainability-challenge.webp" type="button"><img alt="Global finalists, Global Sustainability Challenge. Munich, Bavaria, Germany, 2026" height="718" src="img/awards-global-finalist-global-sustainability-challenge.webp" width="1080"/></button><figcaption><b>Global finalists, Global Sustainability Challenge</b><span>Munich, Bavaria, Germany, 2026</span></figcaption></figure>
+<figure class="shot" style="--r:2.207"><button aria-label="Open photo: ISTE Best Student Award" class="shot__btn" data-cap="ISTE Best Student Award. Hosur, Tamil Nadu, India, 2025" data-full="img/awards-iste-best-student-award.webp" type="button"><img alt="ISTE Best Student Award. Hosur, Tamil Nadu, India, 2025" height="580" src="img/awards-iste-best-student-award.webp" width="1280"/></button><figcaption><b>ISTE Best Student Award</b><span>Hosur, Tamil Nadu, India, 2025</span></figcaption></figure>
+</div>
+<div class="gal-row">
+<figure class="shot" style="--r:1.501"><button aria-label="Open photo: Winners, ThingQbator Cohort 7" class="shot__btn" data-cap="Winners, ThingQbator Cohort 7. Delhi, India, 2025" data-full="img/awards-winners-thingqbator-cohort-7.webp" type="button"><img alt="Winners, ThingQbator Cohort 7. Delhi, India, 2025" height="853" src="img/awards-winners-thingqbator-cohort-7.webp" width="1280"/></button><figcaption><b>Winners, ThingQbator Cohort 7</b><span>Delhi, India, 2025</span></figcaption></figure>
+<figure class="shot" style="--r:1.778"><button aria-label="Open photo: Winners, e-Yantra Robotics Competition" class="shot__btn" data-cap="Winners, e-Yantra Robotics Competition. Mumbai, Maharashtra, India, 2025" data-full="img/awards-winners-eyantra-robotics-competition-2025.webp" type="button"><img alt="Winners, e-Yantra Robotics Competition. Mumbai, Maharashtra, India, 2025" height="720" src="img/awards-winners-eyantra-robotics-competition-2025.webp" width="1280"/></button><figcaption><b>Winners, e-Yantra Robotics Competition</b><span>Mumbai, Maharashtra, India, 2025</span></figcaption></figure>
+<figure class="shot" style="--r:1.778"><button aria-label="Open photo: National finalists, Smart India Hackathon" class="shot__btn" data-cap="National finalists, Smart India Hackathon. Bhilai, Chhattisgarh, India, 2024" data-full="img/awards-national-finalists-smart-india-hackathon.webp" type="button"><img alt="National finalists, Smart India Hackathon. Bhilai, Chhattisgarh, India, 2024" height="720" src="img/awards-national-finalists-smart-india-hackathon.webp" width="1280"/></button><figcaption><b>National finalists, Smart India Hackathon</b><span>Bhilai, Chhattisgarh, India, 2024</span></figcaption></figure>
+</div>
+<div class="gal-row">
+<figure class="shot" style="--r:1.333"><button aria-label="Open photo: International winners, IEEE R10 Robotics Competition" class="shot__btn" data-cap="International winners, IEEE R10 Robotics Competition. Tokyo, Japan, 2024" data-full="img/awards-ieee-r10-robotics-competition-2024-winners.webp" type="button"><img alt="International winners, IEEE R10 Robotics Competition. Tokyo, Japan, 2024" height="600" src="img/awards-ieee-r10-robotics-competition-2024-winners.webp" width="800"/></button><figcaption><b>International winners, IEEE R10 Robotics Competition</b><span>Tokyo, Japan, 2024</span></figcaption></figure>
+<figure class="shot" style="--r:1.501"><button aria-label="Open photo: Smart Bin at the national project expo" class="shot__btn" data-cap="Smart Bin at the national project expo. Puducherry, India, 2024" data-full="img/awards-national-level-project-expo-2024-mvit-puducherry-smart-bin.webp" type="button"><img alt="Smart Bin at the national project expo. Puducherry, India, 2024" height="533" src="img/awards-national-level-project-expo-2024-mvit-puducherry-smart-bin.webp" width="800"/></button><figcaption><b>Smart Bin at the national project expo</b><span>Puducherry, India, 2024</span></figcaption></figure>
+<figure class="shot" style="--r:1.778"><button aria-label="Open photo: BUILD programme participants" class="shot__btn" data-cap="BUILD programme participants. Visakhapatnam, Andhra Pradesh, India, 2024" data-full="img/awards-with-the-participants-of-build-program.webp" type="button"><img alt="BUILD programme participants. Visakhapatnam, Andhra Pradesh, India, 2024" height="720" src="img/awards-with-the-participants-of-build-program.webp" width="1280"/></button><figcaption><b>BUILD programme participants</b><span>Visakhapatnam, Andhra Pradesh, India, 2024</span></figcaption></figure>
+</div>
+<div class="gal-row gal-row--end">
+<figure class="shot" style="--r:1.502"><button aria-label="Open photo: Best Student Performer" class="shot__btn" data-cap="Best Student Performer. Coimbatore, Tamil Nadu, India, 2022" data-full="img/awards-best-student-performer.webp" type="button"><img alt="Best Student Performer. Coimbatore, Tamil Nadu, India, 2022" height="852" src="img/awards-best-student-performer.webp" width="1280"/></button><figcaption><b>Best Student Performer</b><span>Coimbatore, Tamil Nadu, India, 2022</span></figcaption></figure>
+<figure class="shot" style="--r:1.502"><button aria-label="Open photo: Best Project Award" class="shot__btn" data-cap="Best Project Award. Coimbatore, Tamil Nadu, India, 2022" data-full="img/awards-best-project-award.webp" type="button"><img alt="Best Project Award. Coimbatore, Tamil Nadu, India, 2022" height="852" src="img/awards-best-project-award.webp" width="1280"/></button><figcaption><b>Best Project Award</b><span>Coimbatore, Tamil Nadu, India, 2022</span></figcaption></figure>
+</div>
+</div>
+<h3 class="press__title">In the press</h3>
+<div class="press">
+<figure class="clip"><button aria-label="Open clipping: The Covai Mail, July 2026" class="shot__btn" data-cap="The Covai Mail, July 2026. Distinguished Alumni Award." data-full="img/featured-the-covai-mail-newspaper-july-2026.webp" type="button"><img alt="The Covai Mail, July 2026" src="img/featured-the-covai-mail-newspaper-july-2026.webp"/></button><figcaption><b>The Covai Mail</b><span>July 2026</span><em>Distinguished Alumni Award.</em></figcaption></figure>
+<figure class="clip"><button aria-label="Open clipping: The Times of India, October 2024" class="shot__btn" data-cap="The Times of India, October 2024. Niral Thiruvizha Hackathon winners receive Rs 1,00,000." data-full="img/featured-the-times-of-india-newspaper-oct-2024.webp" type="button"><img alt="The Times of India, October 2024" src="img/featured-the-times-of-india-newspaper-oct-2024.webp"/></button><figcaption><b>The Times of India</b><span>October 2024</span><em>Niral Thiruvizha Hackathon winners receive Rs 1,00,000.</em></figcaption></figure>
+<figure class="clip"><button aria-label="Open clipping: The Hindu, September 2024" class="shot__btn" data-cap="The Hindu, September 2024. IEEE R10 International Robotics Competition winners honoured in Tokyo, Japan." data-full="img/featured-the-hindu-newspaper-sep-2024.webp" type="button"><img alt="The Hindu, September 2024" src="img/featured-the-hindu-newspaper-sep-2024.webp"/></button><figcaption><b>The Hindu</b><span>September 2024</span><em>IEEE R10 International Robotics Competition winners honoured in Tokyo, Japan.</em></figcaption></figure>
+<figure class="clip"><button aria-label="Open clipping: The Times of India, May 2024" class="shot__btn" data-cap="The Times of India, May 2024. Selected for the national round of the IEEE R10 Robotics Competition." data-full="img/featured-the-times-of-india-newspaper-may-2024.webp" type="button"><img alt="The Times of India, May 2024" src="img/featured-the-times-of-india-newspaper-may-2024.webp"/></button><figcaption><b>The Times of India</b><span>May 2024</span><em>Selected for the national round of the IEEE R10 Robotics Competition.</em></figcaption></figure>
+</div>
+
+</div>
+</section>
+<section class="minis" id="projects">
+<div class="minis__in">
+<h2 class="minis__title">More projects</h2>
+<ul class="minis__list">
+<li class="mini" id="p-sciycle">
+<div class="mini__head"><h3>SCIYCLE</h3><p>KIT, Coimbatore, Tamil Nadu, India, Sep to Dec 2024</p></div>
+<div class="mini__body"><p>An electric tricycle for differently abled riders, with cycle, electric and autonomous modes. National finalist at the Smart India Hackathon.</p>
+<p class="mini__me">I worked on ergonomics for differently abled users, and on the circuit that switches between the three modes without a jump in throttle.</p></div>
+<img alt="The SCIYCLE tricycle with its team" class="mini__img" height="720" src="img/projects-sciycle-inclusive-autonomous-ev-tricycle.webp" width="1280"/>
+</li>
+<li class="mini" id="p-smartbin">
+<div class="mini__head"><h3>Smart Bin</h3><p>KIT, Coimbatore, Tamil Nadu, India, Aug 2023 to May 2024</p></div>
+<div class="mini__body"><p>A bin that sorts household waste into four categories and sends an alert when it needs emptying. Shown at the National Level Project Expo 2024, MVIT Puducherry.</p>
+<p class="mini__me">I did the literature review and helped the team weigh design options, mainly on weight and which features to add.</p></div>
+<img alt="The Smart Bin team at the project expo" class="mini__img" height="533" src="img/awards-national-level-project-expo-2024-mvit-puducherry-smart-bin.webp" width="800"/>
+</li>
+<li class="mini" id="p-ivdrip">
+<div class="mini__head"><h3>IV drip level detector</h3><p>KIT, Coimbatore, Tamil Nadu, India, Jul 2023 to Apr 2024</p></div>
+<div class="mini__body"><p>A load cell watches the drip bag and stops the flow and raises an alert before it runs dry. Built to fit onto existing stands in hospitals and small clinics.</p></div>
+<img alt="The IV drip level detector" class="mini__img" height="800" src="img/projects-automated-iv-drip-level-detector.webp" width="600"/>
+</li>
+<li class="mini" id="p-cleanser">
+<div class="mini__head"><h3>Vegetable and fruit cleanser</h3><p>KIT, Coimbatore, Tamil Nadu, India, Oct 2023 to Jun 2024</p></div>
+<div class="mini__body"><p>A home appliance that blanches and sterilises produce, in a compact unit made for people with no technical background.</p>
+<p class="mini__me">I did the literature survey, brought the biology side, and helped the team with the mechanical design.</p></div>
+<img alt="The vegetable and fruit cleanser prototype with its touchscreen" class="mini__img" height="963" src="img/projects-vegetable-fruit-cleanser.webp" width="1280"/>
+</li>
+
+</ul>
+</div>
+</section>
+<section class="pubs" id="patent">
+<div class="pubs__in">
+<h2 class="pubs__title">Patent and paper</h2>
+<div class="pubs__grid">
+<article class="pub">
+<h3><a href="https://search.ipindia.gov.in/DesignQRStatus/PDF_Viewer.aspx?AppNo=NDQxNTU5LTAwMQ==&amp;CNo=MjI2MzYx" rel="noopener" target="_blank">Biomimetic Hydrodynamic System for Underwater Applications</a></h3>
+<p class="pub__meta">Design patent 441559-001, March 2026. Patent Office, Government of India.</p>
+<p>The design behind URIS, our stingray-inspired underwater robot for inspection and salvage, built for disaster response. Co-designed with the URIS team at KIT Coimbatore.</p>
+<p><a class="pub__link" href="https://search.ipindia.gov.in/DesignQRStatus/PDF_Viewer.aspx?AppNo=NDQxNTU5LTAwMQ==&amp;CNo=MjI2MzYx" rel="noopener" target="_blank">View the patent</a></p>
+</article>
+<article class="pub">
+<h3><a href="https://doi.org/10.1007/s42452-025-07151-6" rel="noopener" target="_blank">Exploring the synthesis and biomedical potential of banana stem fiber for antimicrobial and wound healing applications</a></h3>
+<p class="pub__meta">Discover Applied Sciences, Springer Nature, volume 7, issue 6, article 613. June 2025.</p>
+<p>A review of how fibre from the banana plant's stem can be turned into materials for wound care. I am one of the co-authors.</p>
+<p><a class="pub__link" href="https://doi.org/10.1007/s42452-025-07151-6" rel="noopener" target="_blank">Read the paper</a></p>
+</article>
+
+</div>
+</div>
+</section>
+<section class="skills" id="skills">
+<div class="skills__in">
+<h2 class="skills__title">Skills</h2>
+<div class="sgrid">
+<article class="sg">
+<h3>Impact and management</h3>
+<ul><li><span class="pill">Project and operations management</span></li><li><span class="pill">Stakeholder management</span></li><li><span class="pill">CSR and ESG</span></li><li><span class="pill">SROI and impact assessment</span></li><li><span class="pill">Monitoring and evaluation</span></li><li><span class="pill">SDG metrics</span></li><li><span class="pill">Fundraising</span></li><li><span class="pill">Product development</span></li><li><span class="pill">Documentation</span></li></ul>
+</article>
+<article class="sg">
+<h3>Data and tools</h3>
+<ul><li><span class="pill">Python</span></li><li><span class="pill">SQL</span></li><li><span class="pill">Excel</span></li><li><span class="pill">Power BI</span></li><li><span class="pill">System Dynamics</span></li><li><span class="pill">QGIS</span></li><li><span class="pill">KoboCollect</span></li><li><span class="pill">MATLAB</span></li><li><span class="pill">Canva</span></li><li><span class="pill">Notion</span></li><li><span class="pill">MS Office</span></li></ul>
+</article>
+<article class="sg">
+<h3>Embedded and hardware</h3>
+<ul><li><span class="pill">Arduino</span></li><li><span class="pill">Raspberry Pi</span></li><li><span class="pill">ArduPilot (ArduRover, ArduSub, obstacle avoidance)</span></li><li><span class="pill">Embedded C</span></li></ul>
+</article>
+<article class="sg">
+<h3>Sensors and actuators</h3>
+<ul><li><span class="pill">LiDAR</span></li><li><span class="pill">Ultrasonic</span></li><li><span class="pill">IR</span></li><li><span class="pill">IMU</span></li><li><span class="pill">GPS</span></li><li><span class="pill">Load cells</span></li><li><span class="pill">pH</span></li><li><span class="pill">Pressure sensors</span></li><li><span class="pill">Motor drivers</span></li></ul>
+</article>
+<article class="sg">
+<h3>Biomedical</h3>
+<ul><li><span class="pill">Biosignal acquisition and processing (ECG, EMG, EEG)</span></li><li><span class="pill">Filtering</span></li><li><span class="pill">Bioinstrumentation</span></li></ul>
+</article>
+<article class="sg">
+<h3>Fabrication and design</h3>
+<ul><li><span class="pill">EasyEDA PCB design</span></li><li><span class="pill">3D printing (FDM)</span></li><li><span class="pill">Fusion 360</span></li></ul>
+</article>
+<article class="sg">
+<h3>Domains</h3>
+<ul><li><span class="pill">Underwater robotics</span></li><li><span class="pill">IoT</span></li><li><span class="pill">Clean energy</span></li><li><span class="pill">Assistive technology</span></li><li><span class="pill">Disaster response</span></li></ul>
+</article>
+
+</div>
+</div>
+</section>
+<dialog aria-label="Resumes" class="rs" data-lenis-prevent="" id="rs">
+<div class="rs__card"><button class="rs__x" id="rs-x" type="button" aria-label="Close">&times;</button>
+<h3>Resume</h3><p>Pick the one that fits the role.</p>
+<a class="rs__row" href="resume/Gladson-Paul-E-Resume.pdf" download><span><b>Management</b><em>Leadership, consulting and operations</em></span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a>
+<a class="rs__row" href="resume/Gladson-Paul-E-Resume-Electronics.pdf" download><span><b>Electronics and hardware</b><em>Robotics, embedded and product design</em></span><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg></a>
+</div></dialog>
+<dialog aria-label="Photo viewer" class="lb" data-lenis-prevent="" id="lb">
+<button aria-label="Close" class="lb__x" type="button">Close</button>
+<div class="lb__card">
+<img alt="" class="lb__img"/>
+<div class="lb__text">
+<h3 class="lb__title"></h3>
+<p class="lb__sub"></p>
+<p class="lb__note"></p>
+<button class="lb__map" id="lb-map" type="button" hidden>Show on map</button>
+</div>
+</div>
+</dialog>
+</main>
+<footer class="foot" id="contact">
+<canvas aria-hidden="true" class="foot__canvas" id="ripples2"></canvas>
+<div class="foot__main">
+<div class="foot__text">
+<h2 class="foot__big">Let's connect.</h2>
+<p class="foot__sub">If you are working on something, or just want to say hello, write to me.</p>
+<span class="foot__mailrow"><a class="foot__mail" href="mailto:gladsonpaule@gmail.com">gladsonpaule@gmail.com</a><button class="copy" id="copy" type="button" aria-label="Copy email address">Copy</button><span class="sr" id="copy-live" aria-live="polite"></span></span>
+<div class="foot__cta">
+<button class="btn" id="rs-open" type="button">Resume</button>
+<a class="btn btn--text" href="https://www.linkedin.com/in/gladsonpaule" rel="noopener" target="_blank">LinkedIn</a>
+</div>
+</div>
+</div>
+<div class="foot__base">
+<p>Gladson Paul E. IIT Bombay, Mumbai, Maharashtra, India.</p>
+<p>© 2026 <a class="foot__top" href="#top">Back to top</a></p>
+<p class="foot__ai">Built with Claude</p>
+</div>
+</footer>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="js/geo.js"></script>
+<script src="js/main.js"></script>
+<script src="js/places.js"></script>
+</body>
+</html>

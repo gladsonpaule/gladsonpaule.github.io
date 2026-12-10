@@ -1,0 +1,141 @@
+{
+  "title": "Awards",
+  "lede": "Robotics, hackathons, sustainability and student leadership, from Coimbatore to Tokyo and Munich.",
+  "rows": [
+    {
+      "end": false,
+      "shots": [
+        {
+          "title": "Distinguished Alumni Award",
+          "place": "Coimbatore, Tamil Nadu, India, 2026",
+          "src": "img/awards-distinguished-alumni-award.webp",
+          "width": "1280",
+          "height": "524",
+          "ratio": "2.443"
+        },
+        {
+          "title": "Global finalists, Global Sustainability Challenge",
+          "place": "Munich, Bavaria, Germany, 2026",
+          "src": "img/awards-global-finalist-global-sustainability-challenge.webp",
+          "width": "1080",
+          "height": "718",
+          "ratio": "1.504"
+        },
+        {
+          "title": "ISTE Best Student Award",
+          "place": "Hosur, Tamil Nadu, India, 2025",
+          "src": "img/awards-iste-best-student-award.webp",
+          "width": "1280",
+          "height": "580",
+          "ratio": "2.207"
+        }
+      ]
+    },
+    {
+      "end": false,
+      "shots": [
+        {
+          "title": "Winners, ThingQbator Cohort 7",
+          "place": "Delhi, India, 2025",
+          "src": "img/awards-winners-thingqbator-cohort-7.webp",
+          "width": "1280",
+          "height": "853",
+          "ratio": "1.501"
+        },
+        {
+          "title": "Winners, e-Yantra Robotics Competition",
+          "place": "Mumbai, Maharashtra, India, 2025",
+          "src": "img/awards-winners-eyantra-robotics-competition-2025.webp",
+          "width": "1280",
+          "height": "720",
+          "ratio": "1.778"
+        },
+        {
+          "title": "National finalists, Smart India Hackathon",
+          "place": "Bhilai, Chhattisgarh, India, 2024",
+          "src": "img/awards-national-finalists-smart-india-hackathon.webp",
+          "width": "1280",
+          "height": "720",
+          "ratio": "1.778"
+        }
+      ]
+    },
+    {
+      "end": false,
+      "shots": [
+        {
+          "title": "International winners, IEEE R10 Robotics Competition",
+          "place": "Tokyo, Japan, 2024",
+          "src": "img/awards-ieee-r10-robotics-competition-2024-winners.webp",
+          "width": "800",
+          "height": "600",
+          "ratio": "1.333"
+        },
+        {
+          "title": "Smart Bin at the national project expo",
+          "place": "Puducherry, India, 2024",
+          "src": "img/awards-national-level-project-expo-2024-mvit-puducherry-smart-bin.webp",
+          "width": "800",
+          "height": "533",
+          "ratio": "1.501"
+        },
+        {
+          "title": "BUILD programme participants",
+          "place": "Visakhapatnam, Andhra Pradesh, India, 2024",
+          "src": "img/awards-with-the-participants-of-build-program.webp",
+          "width": "1280",
+          "height": "720",
+          "ratio": "1.778"
+        }
+      ]
+    },
+    {
+      "end": true,
+      "shots": [
+        {
+          "title": "Best Student Performer",
+          "place": "Coimbatore, Tamil Nadu, India, 2022",
+          "src": "img/awards-best-student-performer.webp",
+          "width": "1280",
+          "height": "852",
+          "ratio": "1.502"
+        },
+        {
+          "title": "Best Project Award",
+          "place": "Coimbatore, Tamil Nadu, India, 2022",
+          "src": "img/awards-best-project-award.webp",
+          "width": "1280",
+          "height": "852",
+          "ratio": "1.502"
+        }
+      ]
+    }
+  ],
+  "pressTitle": "In the press",
+  "press": [
+    {
+      "outlet": "The Covai Mail",
+      "date": "July 2026",
+      "note": "Distinguished Alumni Award.",
+      "src": "img/featured-the-covai-mail-newspaper-july-2026.webp"
+    },
+    {
+      "outlet": "The Times of India",
+      "date": "October 2024",
+      "note": "Niral Thiruvizha Hackathon winners receive Rs 1,00,000.",
+      "src": "img/featured-the-times-of-india-newspaper-oct-2024.webp"
+    },
+    {
+      "outlet": "The Hindu",
+      "date": "September 2024",
+      "note": "IEEE R10 International Robotics Competition winners honoured in Tokyo, Japan.",
+      "src": "img/featured-the-hindu-newspaper-sep-2024.webp"
+    },
+    {
+      "outlet": "The Times of India",
+      "date": "May 2024",
+      "note": "Selected for the national round of the IEEE R10 Robotics Competition.",
+      "src": "img/featured-the-times-of-india-newspaper-may-2024.webp"
+    }
+  ]
+}

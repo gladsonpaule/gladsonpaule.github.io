@@ -1,0 +1,19 @@
+{
+  "title": "Patent and paper",
+  "items": [
+    {
+      "title": "Biomimetic Hydrodynamic System for Underwater Applications",
+      "url": "https://search.ipindia.gov.in/DesignQRStatus/PDF_Viewer.aspx?AppNo=NDQxNTU5LTAwMQ==&CNo=MjI2MzYx",
+      "meta": "Design patent 441559-001, March 2026. Patent Office, Government of India.",
+      "text": "The design behind URIS, our stingray-inspired underwater robot for inspection and salvage, built for disaster response. Co-designed with the URIS team at KIT Coimbatore.",
+      "linkLabel": "View the patent"
+    },
+    {
+      "title": "Exploring the synthesis and biomedical potential of banana stem fiber for antimicrobial and wound healing applications",
+      "url": "https://doi.org/10.1007/s42452-025-07151-6",
+      "meta": "Discover Applied Sciences, Springer Nature, volume 7, issue 6, article 613. June 2025.",
+      "text": "A review of how fibre from the banana plant's stem can be turned into materials for wound care. I am one of the co-authors.",
+      "linkLabel": "Read the paper"
+    }
+  ]
+}

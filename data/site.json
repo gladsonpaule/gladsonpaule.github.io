@@ -1,0 +1,68 @@
+{
+  "title": "Gladson Paul E",
+  "description": "Gladson Paul E. Biomedical engineer turned technology and development student at IIT Bombay. I build things that work for people.",
+  "ogTitle": "Gladson Paul E",
+  "ogDescription": "Biomedical engineer turned technology and development student at IIT Bombay. I build things that work for people.",
+  "hero": {
+    "tagline": "I build things that work for people.",
+    "sub": "M.Tech student in Technology and Development at IIT Bombay. I work where technology, people and policy meet, and stay with an idea until it reaches the people it is for.",
+    "lines": [
+      "Gladson",
+      "Paul E"
+    ],
+    "photo": {
+      "alt": "Gladson speaking into a microphone at an event",
+      "src": "img/me-speaking.webp",
+      "width": "1800",
+      "height": "1200"
+    }
+  },
+  "about": {
+    "photo": {
+      "alt": "Portrait of Gladson Paul E",
+      "src": "img/me-portrait.webp",
+      "width": "800",
+      "height": "800"
+    },
+    "title": "About me",
+    "paragraphs": [
+      "I started in biomedical engineering at KIT, Coimbatore, building hardware: a waste sorter, an IV drip monitor, an underwater robot. At IIT Bombay I study Technology and Development, which adds the other half of the question: who a project is for, who pays for it, and whether it keeps working after the team has gone.",
+      "I have competed in Tokyo and Munich, helped student startups raise Rs 10 lakh+, and studied water access in a village in Tamil Nadu. I speak English and Tamil, with working Hindi and Malayalam. Away from work I sing and play keyboard, guitar and ukulele."
+    ]
+  },
+  "footer": {
+    "heading": "Let's connect.",
+    "sub": "If you are working on something, or just want to say hello, write to me.",
+    "email": "gladsonpaule@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/gladsonpaule",
+    "place": "Gladson Paul E. IIT Bombay, Mumbai, Maharashtra, India.",
+    "year": "2026",
+    "note": "Built with Claude"
+  },
+  "nav": [
+    {
+      "href": "#about",
+      "label": "About"
+    },
+    {
+      "href": "#education",
+      "label": "Education"
+    },
+    {
+      "href": "#work",
+      "label": "Work"
+    },
+    {
+      "href": "#journey",
+      "label": "Journey"
+    },
+    {
+      "href": "#awards",
+      "label": "Awards"
+    },
+    {
+      "href": "#contact",
+      "label": "Contact"
+    }
+  ]
+}

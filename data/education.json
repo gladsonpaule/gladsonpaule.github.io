@@ -1,0 +1,38 @@
+[
+  {
+    "variant": "iitb",
+    "logo": {
+      "alt": "IIT Bombay logo",
+      "src": "img/edu-logo-iitb.webp",
+      "width": "120",
+      "height": "120"
+    },
+    "date": "2025 to 2027",
+    "title": "M.Tech, Technology and Development",
+    "org": "IIT Bombay, Mumbai, Maharashtra, India"
+  },
+  {
+    "variant": "kit",
+    "logo": {
+      "alt": "Kalaignarkarunanidhi Institute of Technology, Coimbatore logo",
+      "src": "img/edu-logo-kit.webp",
+      "width": "120",
+      "height": "120"
+    },
+    "date": "2021 to 2025",
+    "title": "B.E., Biomedical Engineering",
+    "org": "Kalaignarkarunanidhi Institute of Technology, Coimbatore, Tamil Nadu, India"
+  },
+  {
+    "variant": "nmcs",
+    "logo": {
+      "alt": "Nirmala Matha Convent School, Coimbatore logo",
+      "src": "img/edu-logo-nmcs.webp",
+      "width": "120",
+      "height": "120"
+    },
+    "date": "2017 to 2019",
+    "title": "Higher secondary",
+    "org": "Nirmala Matha Convent School, Coimbatore, Tamil Nadu, India"
+  }
+]

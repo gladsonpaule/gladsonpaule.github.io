@@ -1,0 +1,57 @@
+{
+  "title": "More projects",
+  "items": [
+    {
+      "id": "p-sciycle",
+      "title": "SCIYCLE",
+      "meta": "KIT, Coimbatore, Tamil Nadu, India, Sep to Dec 2024",
+      "text": "An electric tricycle for differently abled riders, with cycle, electric and autonomous modes. National finalist at the Smart India Hackathon.",
+      "me": "I worked on ergonomics for differently abled users, and on the circuit that switches between the three modes without a jump in throttle.",
+      "img": {
+        "alt": "The SCIYCLE tricycle with its team",
+        "src": "img/projects-sciycle-inclusive-autonomous-ev-tricycle.webp",
+        "width": "1280",
+        "height": "720"
+      }
+    },
+    {
+      "id": "p-smartbin",
+      "title": "Smart Bin",
+      "meta": "KIT, Coimbatore, Tamil Nadu, India, Aug 2023 to May 2024",
+      "text": "A bin that sorts household waste into four categories and sends an alert when it needs emptying. Shown at the National Level Project Expo 2024, MVIT Puducherry.",
+      "me": "I did the literature review and helped the team weigh design options, mainly on weight and which features to add.",
+      "img": {
+        "alt": "The Smart Bin team at the project expo",
+        "src": "img/awards-national-level-project-expo-2024-mvit-puducherry-smart-bin.webp",
+        "width": "800",
+        "height": "533"
+      }
+    },
+    {
+      "id": "p-ivdrip",
+      "title": "IV drip level detector",
+      "meta": "KIT, Coimbatore, Tamil Nadu, India, Jul 2023 to Apr 2024",
+      "text": "A load cell watches the drip bag and stops the flow and raises an alert before it runs dry. Built to fit onto existing stands in hospitals and small clinics.",
+      "me": null,
+      "img": {
+        "alt": "The IV drip level detector",
+        "src": "img/projects-automated-iv-drip-level-detector.webp",
+        "width": "600",
+        "height": "800"
+      }
+    },
+    {
+      "id": "p-cleanser",
+      "title": "Vegetable and fruit cleanser",
+      "meta": "KIT, Coimbatore, Tamil Nadu, India, Oct 2023 to Jun 2024",
+      "text": "A home appliance that blanches and sterilises produce, in a compact unit made for people with no technical background.",
+      "me": "I did the literature survey, brought the biology side, and helped the team with the mechanical design.",
+      "img": {
+        "alt": "The vegetable and fruit cleanser prototype with its touchscreen",
+        "src": "img/projects-vegetable-fruit-cleanser.webp",
+        "width": "1280",
+        "height": "963"
+      }
+    }
+  ]
+}
